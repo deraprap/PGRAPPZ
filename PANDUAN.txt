@@ -1,0 +1,17 @@
+<| PANDUAN PAKAI |>
+
+1. Siapkan Panel Pterodactyl ( Rekomendasi )
+2. Upload Zip Yang Dikasih Tehtarik Store Ke Panel Pterodactyl
+3. Ekstrak/Unarchive Zip ( Titik Tiga Zipnya )
+4. Buka Folder, Centang Semua File dan Folder Dalemnya, Move Pakai Tombol Move Di Bawah, Move Ke .. ( Titik 2 )
+5. Setelah Itu Isi Settings.js Sesuai Ketentuan Yang Tertera
+6. Setelah Isi Settings.js, Start Panelnya
+7. Kamu Akan Ditanyai Pakai Pairing Atau Ngga, Kamu Pilih Pairing Aja ( Rekomendasi ) Dengan Ketik y
+8. Setelah Itu Kamu Disuruh Masukin Nomer Wa Untuk Botnya, Pakai 62 Ya Bukan 0 ( Kode Negara ), Misal 628473937
+9. Setelah Itu Akan Muncul Kode Pairing, Hafalin Kodenya!
+10. Masuk Ke Whatsapp, Titik 3 Pilih Perangkat Tertaut > Tautkan Perangkat > Gunakan Nomor Telepon, Nah Masukin Kode Pairingnya Kesana
+11. Bot Akan Terhubung Dan Siap Pakai!
+
+<| TERIMAKASIH |>
+
+~ Salam hangat, Tehtarik Store ( Real Dev YGY )
